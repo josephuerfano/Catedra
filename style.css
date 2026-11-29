@@ -20,7 +20,7 @@ body{background:#0e1430;color:#fff;font:16px/1.5 system-ui,-apple-system,"Segoe 
 .barra{height:7px;background:#ffffff26;border-radius:4px;flex:1;max-width:220px}
 .barra i{display:block;height:100%;background:var(--oro);border-radius:4px}
 
-/* Se bajan ambos slots por igual para que los sprites queden más cerca de la interfaz. */
+/* Dorn conserva su posición; los demás sprites bajan un poco más. */
 .slot{position:absolute;bottom:0}
 #izq{left:9%}#der{right:9%}
 .pj{width:130px;height:200px;border-radius:6px;display:flex;align-items:flex-end;justify-content:center;padding:8px;color:#fff;font-weight:700;
@@ -68,7 +68,9 @@ button:disabled small{color:#fff}
 :root{--h:clamp(150px,36vh,320px)}
 .pj.sprite{width:auto;height:auto;padding:0;border:0;background:none;display:block;opacity:.78}
 .pj.sprite.habla{opacity:1}
-.pj.sprite img{display:block;height:calc(var(--h) * var(--s,1));width:auto;max-width:none;filter:drop-shadow(0 6px 8px rgba(0,0,0,.35))}
+.pj.sprite img{display:block;height:calc(var(--h) * var(--s,1));width:auto;max-width:none;filter:drop-shadow(0 6px 8px rgba(0,0,0,.35));transform:translateY(10px)}
+/* Mantener a Dorn en su posición actual; los otros personajes bajan 10px adicionales. */
+.pj.sprite:has(img:not([alt="Dorn"])) img{transform:translateY(20px)}
 /* Snik y Zuzu tienen el mismo tamaño visual, ligeramente mayor que antes. */
 .pj.sprite img[alt="Snik"]{height:calc(var(--h) * 1.12)}
 .pj.sprite img[alt="Zuzu"]{height:calc(var(--h) * 1.12)}
