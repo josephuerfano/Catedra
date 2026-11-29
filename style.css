@@ -68,7 +68,8 @@ button:disabled small{color:#fff}
 .pj.sprite{width:auto;height:auto;padding:0;border:0;background:none;display:block;opacity:.78}
 .pj.sprite.habla{opacity:1}
 .pj.sprite img{display:block;height:calc(var(--h) * var(--s,1));width:auto;max-width:none;filter:drop-shadow(0 6px 8px rgba(0,0,0,.35))}
-/* Ajuste de escala visual para equilibrar los modelos de Snik y Mora. */
-.pj.sprite img[alt="Snik"]{height:var(--h)}
+/* Snik y Zuzu tienen el mismo tamaño visual, ligeramente mayor que antes. */
+.pj.sprite img[alt="Snik"]{height:calc(var(--h) * 1.12)}
+.pj.sprite img[alt="Zuzu"]{height:calc(var(--h) * 1.12)}
 .pj.sprite img[alt="Mora"]{height:calc(var(--h) * 1.07)}
 @media(max-width:640px){:root{--h:clamp(110px,26vh,200px)}}
