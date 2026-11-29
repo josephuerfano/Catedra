@@ -20,7 +20,8 @@ body{background:#0e1430;color:#fff;font:16px/1.5 system-ui,-apple-system,"Segoe 
 .barra{height:7px;background:#ffffff26;border-radius:4px;flex:1;max-width:220px}
 .barra i{display:block;height:100%;background:var(--oro);border-radius:4px}
 
-.slot{position:absolute;bottom:14px}
+/* Se bajan ambos slots por igual para que los sprites queden más cerca de la interfaz. */
+.slot{position:absolute;bottom:0}
 #izq{left:9%}#der{right:9%}
 .pj{width:130px;height:200px;border-radius:6px;display:flex;align-items:flex-end;justify-content:center;padding:8px;color:#fff;font-weight:700;
   border:2px solid #fff8;text-shadow:0 1px 3px #0008;opacity:.6;transition:opacity .2s,transform .2s}
